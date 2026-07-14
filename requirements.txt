@@ -1,0 +1,8 @@
+streamlit
+yfinance
+scikit-learn
+xgboost==3.3.0
+joblib
+pandas
+numpy
+matplotlib
